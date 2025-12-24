@@ -11,6 +11,8 @@ I am currently working on understanding real-world technology through product an
 ### Featured Work
 - Product Analysis – Google Pay
 - product Analysis -Amazon
+-  UX improvement summary added for better usability understanding.
+
 
 ### Goal
 To build practical tech understanding and prepare for software-related roles.
