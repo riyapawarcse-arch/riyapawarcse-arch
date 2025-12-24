@@ -12,6 +12,8 @@ I am currently working on understanding real-world technology through product an
 - Product Analysis – Google Pay
 - product Analysis -Amazon
 -  UX improvement summary added for better usability understanding.
+ - User personas added to understand different Amazon app users
+
 
 
 ### Goal
